@@ -11,6 +11,7 @@ final class AppOnboardingUITests: XCTestCase {
     }
 
     func testIntroShowsPocketEncyclopediaTitle() throws {
+        try XCTSkipUnless(uiTestConfiguration.languageCode == "en", "The title copy is checked in the English configurations.")
         let app = launchWikipediaAppRobot(onboardingState: .notCompleted)
         app.onboarding.assertPage(.intro)
         let title = app.base.app.staticTexts["The free encyclopedia, in your pocket"]
