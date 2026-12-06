@@ -10,6 +10,13 @@ final class AppOnboardingUITests: XCTestCase {
             .assertPage(.intro)
     }
 
+    func testIntroShowsPocketEncyclopediaTitle() throws {
+        let app = launchWikipediaAppRobot(onboardingState: .notCompleted)
+        app.onboarding.assertPage(.intro)
+        let title = app.base.app.staticTexts["The free encyclopedia, in your pocket"]
+        app.base.assertExists(title, timeout: 10)
+    }
+
     func testOnboardingScreenshots() throws {
         enum ScreenshotNames: String {
             case intro = "App Onboarding Intro"
