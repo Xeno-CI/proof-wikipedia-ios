@@ -1,0 +1,18 @@
+"WMFComponents/Sources/WMFComponents/Components/App Onboarding/WMFAppOnboardingViewModel.swift"
+  h_e90f0321dd544b 44
+Wikipedia/Localizations/en.lproj/Localizable.strings
+  h_e90f0321dd544b 163
+WikipediaUITests/AppOnboardingUITests.swift
+  h_e90f0321dd544b 13-19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "fb0e5df5c60155af6817a29c100ae8410442f722",
+  "prompts": {},
+  "humans": {
+    "h_e90f0321dd544b": {
+      "author": "001005HS <99410048+001005HS@users.noreply.github.com>"
+    }
+  }
+}
